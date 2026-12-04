@@ -71,4 +71,9 @@ public class StudentManager {
         students.remove(student);
         System.out.println("Student deleted successfully!");
     }
+
+    // New method added by Developer 1
+    public void countStudents() {
+        System.out.println("Total number of students: " + students.size());
+    }
 }
