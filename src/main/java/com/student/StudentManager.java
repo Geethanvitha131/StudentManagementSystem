@@ -71,4 +71,21 @@ public class StudentManager {
         students.remove(student);
         System.out.println("Student deleted successfully!");
     }
+    // New method added by Developer 2
+public void displayStudentsByDepartment(String department) {
+
+    boolean found = false;
+
+    for (Student student : students) {
+
+        if (student.getDepartment().equalsIgnoreCase(department)) {
+            student.displayDetails();
+            found = true;
+        }
+    }
+
+    if (!found) {
+        System.out.println("No students found in this department!");
+    }
+}
 }
