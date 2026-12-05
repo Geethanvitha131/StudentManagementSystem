@@ -15,3 +15,4 @@ A Java console-based Student Management System.
 - Maven
 - Git
 - GitHub
+This project demonstrates Git Fetch and Stash operations.
